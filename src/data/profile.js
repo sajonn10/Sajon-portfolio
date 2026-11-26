@@ -1,0 +1,16 @@
+export const profile = {
+  name: "Sajon S",
+  role: "MERN Stack Developer",
+  secondaryRole: "Full Stack Developer",
+  location: "Bengaluru, Karnataka, India",
+  github: "https://github.com/sajonn10",
+  linkedin: "https://www.linkedin.com/in/sajon-mern/",
+  email: "sajonsajon1414@gmail.com",
+  resumePath: "/resume/sajon-resume.pdf",
+  education: "Bachelor of Computer Applications (BCA)",
+  college: "Scott Christian College",
+  graduation: "2026",
+  training: "6 Months of MERN Stack Development Training",
+  trainingOrganization: "JSpiders, Bengaluru",
+  objective: "Seeking Fresher / Entry-Level MERN Stack Developer opportunities",
+};
