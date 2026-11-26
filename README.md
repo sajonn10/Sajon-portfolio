@@ -1,4 +1,4 @@
-# Immanuvel S — Portfolio
+# Sajon S — Portfolio
 
 A responsive React + JavaScript portfolio built with Vite.
 
